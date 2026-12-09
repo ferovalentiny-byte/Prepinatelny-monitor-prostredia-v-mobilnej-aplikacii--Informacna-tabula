@@ -1,0 +1,1 @@
+# Prepinatelny-monitor-prostredia-v-mobilnej-aplikacii--Informacna-tabula
